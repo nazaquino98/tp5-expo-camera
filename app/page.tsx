@@ -1,5 +1,5 @@
-import Index from "./index"
+import Index from "./index";
 
 export default function Page() {
-  return <Index />
+  return <Index />;
 }
