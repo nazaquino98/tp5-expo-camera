@@ -20,7 +20,7 @@ export default function FaceLogin() {
     data.append("image", { uri, name: "face.jpg", type: "image/jpeg" })
 
     try {
-      const res = await fetch("https://52ve8mm1q0ra.share.zrok.io/recognize", {
+      const res = await fetch("https://ixk9cqrvwl5t.share.zrok.io/recognize", {
         method: "POST",
         headers: { skip_zrok_interstitial: "true" },
         body: data,

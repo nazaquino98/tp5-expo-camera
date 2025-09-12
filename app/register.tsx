@@ -27,7 +27,7 @@ export default function Register() {
     data.append("cuil", cuil)
 
     try {
-      const res = await fetch("https://52ve8mm1q0ra.share.zrok.io/register", {
+      const res = await fetch("https://ixk9cqrvwl5t.share.zrok.io/register", {
         method: "POST",
         headers: { skip_zrok_interstitial: "true" },
         body: data,
